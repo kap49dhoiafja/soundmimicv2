@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "soundmimic",
+  "version": "${version}",
+  "name": "Sound Mimic",
+  "description": "Look at a block or creature, press M and dub its sounds with your own voice.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.soundmimic.SoundMimicMod"],
+    "client": ["com.soundmimic.SoundMimicClient"]
+  },
+  "mixins": ["soundmimic.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.0"
+  }
+}
